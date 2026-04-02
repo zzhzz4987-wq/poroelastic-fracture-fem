@@ -12,6 +12,3 @@ pip install matplotlib
 #运行 算例1 裂缝局部网格尺寸hf=0.04 模拟时间t=1.5
 python3 main.py simulate --scenario 1 --hf 0.04 --time 1.5
 
-
-powercfg.exe /hibernate on
-shutdown /h
